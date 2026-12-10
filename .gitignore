@@ -1,0 +1,11 @@
+# Локальные окружения Python
+/.venv/
+/.venv-rl-course/
+
+# Байткод Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Контрольные копии Jupyter
+.ipynb_checkpoints/
